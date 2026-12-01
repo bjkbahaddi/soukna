@@ -3,80 +3,80 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>سكنى Soukna – لقى سكنتك في الداوديات</title>
-<meta name="description" content="بيت، شقة مشتركة، ستوديو حدا كلية القانون، جامعة القاضي عياض، مراكش – بلا سمسار">
+<title>سكنى يومي Soukna Daily – كراء الدور بالنهار فمراكش</title>
+<meta name="description" content="رياض، شقق و فيلات للكراء بالنهار فمراكش – كلم مول الدار مباشرة بلا سمسار">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;800;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
-tailwind.config = {
-  theme: { extend: {
-    colors: { teal: { DEFAULT: '#0F4C5C', dark: '#0A3641', soft: '#E6F0F2' }, brand: '#FF9F45' },
-    fontFamily: { display: ['Cairo','sans-serif'], body: ['Tajawal','sans-serif'] }
-  } }
-}
+tailwind.config = { theme: { extend: {
+  colors: { teal: { DEFAULT: '#0F4C5C', dark: '#0A3641', soft: '#E6F0F2' }, brand: '#FF9F45' },
+  fontFamily: { display: ['Cairo','sans-serif'], body: ['Tajawal','sans-serif'] }
+} } }
 </script>
 <style>
   :root { --teal:#0F4C5C; --orange:#FF9F45; }
   html { scroll-behavior: smooth; scroll-padding-top: 76px; }
-  body { font-family: 'Tajawal', sans-serif; background:#fff; color:#12303a; }
-  h1,h2,h3,.font-display { font-family:'Cairo', sans-serif; }
-
-  /* zellij-style 8-point star pattern */
-  .zellij {
-    background-color: var(--teal);
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.09' stroke-width='1.5'%3E%3Crect x='14' y='14' width='36' height='36'/%3E%3Crect x='14' y='14' width='36' height='36' transform='rotate(45 32 32)'/%3E%3Ccircle cx='32' cy='32' r='6'/%3E%3C/g%3E%3C/svg%3E");
-  }
-  .chip { transition: background .15s, color .15s, border-color .15s; }
-  .chip[aria-pressed="true"] { background: var(--orange); color:#3a1d00; border-color: var(--orange); }
-  .card-img { aspect-ratio: 4/3; object-fit: cover; width:100%; background:#dfe9eb; }
-  .wa-btn { background:#25D366; }
-  .wa-btn:hover { background:#1fb858; }
-  :focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+  body { font-family:'Tajawal',sans-serif; background:#fff; color:#12303a; }
+  h1,h2,h3,.font-display { font-family:'Cairo',sans-serif; }
+  .zellij { background-color:var(--teal);
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.09' stroke-width='1.5'%3E%3Crect x='14' y='14' width='36' height='36'/%3E%3Crect x='14' y='14' width='36' height='36' transform='rotate(45 32 32)'/%3E%3Ccircle cx='32' cy='32' r='6'/%3E%3C/g%3E%3C/svg%3E"); }
+  .chip { transition:background .15s,color .15s,border-color .15s; }
+  .chip[aria-pressed="true"] { background:var(--orange); color:#3a1d00; border-color:var(--orange); }
+  .card-img { aspect-ratio:4/3; object-fit:cover; width:100%; background:#dfe9eb; }
+  .wa-btn { background:#25D366; } .wa-btn:hover { background:#1fb858; }
+  :focus-visible { outline:3px solid var(--orange); outline-offset:2px; }
   .field { width:100%; border:1.5px solid #cfdde0; border-radius:12px; padding:.75rem .9rem; background:#fff; color:#12303a; }
-  .field:focus { border-color: var(--teal); outline: none; box-shadow: 0 0 0 3px rgba(15,76,92,.15); }
-  @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } * { transition:none !important; } }
+  .field:focus { border-color:var(--teal); outline:none; box-shadow:0 0 0 3px rgba(15,76,92,.15); }
+  @media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} *{transition:none!important} }
 </style>
 </head>
 <body class="antialiased">
 
-<!-- 1. Header -->
 <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-teal-soft">
   <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-    <a href="#top" class="flex items-center gap-2" aria-label="سكنى Soukna">
+    <a href="#top" class="flex items-center gap-2" aria-label="سكنى يومي Soukna Daily">
       <span class="w-9 h-9 rounded-lg bg-teal flex items-center justify-center" aria-hidden="true">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FF9F45" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>
       </span>
-      <span class="font-display font-black text-xl text-teal leading-none">سكنى <span class="text-brand text-base font-extrabold" dir="ltr">Soukna</span></span>
+      <span class="font-display font-black text-xl text-teal leading-none">سكنى يومي <span class="hidden sm:inline text-brand text-base font-extrabold" dir="ltr">Soukna Daily</span></span>
     </a>
-    <a href="#owners" class="bg-brand hover:bg-orange-400 text-[#3a1d00] font-display font-extrabold text-sm sm:text-base px-4 py-2 rounded-full transition">أضف دارك مجانا</a>
+    <div class="flex items-center gap-2">
+      <select id="lang" aria-label="Language" class="border-2 border-teal-soft rounded-full px-2 py-1.5 text-sm font-bold text-teal bg-white">
+        <option value="ar">العربية</option><option value="fr">Français</option><option value="en">English</option>
+      </select>
+      <a href="#owners" class="bg-brand hover:bg-orange-400 text-[#3a1d00] font-display font-extrabold text-sm sm:text-base px-3 sm:px-4 py-2 rounded-full transition">أضف دارك مجانا</a>
+    </div>
   </div>
 </header>
 
 <main id="top">
-<!-- 2. Hero -->
 <section class="zellij text-white">
   <div class="max-w-6xl mx-auto px-4 py-12 sm:py-20">
-    <h1 class="font-display font-black text-4xl sm:text-6xl leading-tight max-w-3xl">لقى سكنتك في الداوديات</h1>
-    <p class="mt-4 text-base sm:text-xl text-white/85 max-w-2xl leading-8">بيت، شقة مشتركة، ستوديو - حدا كلية القانون و العلوم السملالية، جامعة القاضي عياض، مراكش - بلا سمسار</p>
+    <h1 class="font-display font-black text-4xl sm:text-6xl leading-tight max-w-3xl">لقى دار للكراء بالنهار فمراكش</h1>
+    <p class="mt-4 text-base sm:text-xl text-white/85 max-w-2xl leading-8">رياض، شقة، فيلا، ستوديو - كري ليلة ولا بزاف ديال الليالي، و كلم مول الدار مباشرة - بلا سمسار</p>
 
-    <div class="mt-8 bg-white rounded-2xl p-2 flex items-center gap-2 max-w-2xl shadow-lg">
-      <svg class="mr-2 ml-1 shrink-0" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F4C5C" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-      <input id="search" type="search" placeholder="قلب على دار: ستوديو، مفروش، الثمن..." aria-label="بحث" class="flex-1 min-w-0 bg-transparent text-teal-dark placeholder-slate-400 py-3 outline-none text-base">
-      <button id="searchBtn" class="bg-teal hover:bg-teal-dark text-white font-display font-extrabold px-5 py-3 rounded-xl transition">قلب</button>
+    <div class="mt-8 bg-white rounded-2xl p-3 max-w-3xl shadow-lg grid gap-2 sm:grid-cols-[1.4fr_1fr_1fr_auto] text-teal-dark">
+      <input id="search" type="search" placeholder="قلب: رياض، جليز، مسبح..." aria-label="بحث" class="field">
+      <label class="sr-only" for="dIn">تاريخ الوصول</label>
+      <input id="dIn" type="date" class="field" aria-label="تاريخ الوصول">
+      <label class="sr-only" for="dOut">تاريخ المغادرة</label>
+      <input id="dOut" type="date" class="field" aria-label="تاريخ المغادرة">
+      <button id="searchBtn" class="bg-teal hover:bg-teal-dark text-white font-display font-extrabold px-6 py-3 rounded-xl transition">قلب</button>
     </div>
+    <p class="mt-2 text-sm text-white/70">التواريخ اللي كتختار كتمشي مع رسالة واتساب لمول الدار.</p>
 
     <div id="filters" class="mt-5 flex flex-wrap gap-2" role="group" aria-label="نوع السكن">
       <button class="chip border-2 border-white/40 rounded-full px-5 py-2 font-display font-extrabold" data-type="all" aria-pressed="true">الكل</button>
-      <button class="chip border-2 border-white/40 rounded-full px-5 py-2 font-display font-extrabold" data-type="بيت" aria-pressed="false">بيت</button>
-      <button class="chip border-2 border-white/40 rounded-full px-5 py-2 font-display font-extrabold" data-type="شقة مشتركة" aria-pressed="false">شقة مشتركة</button>
+      <button class="chip border-2 border-white/40 rounded-full px-5 py-2 font-display font-extrabold" data-type="رياض" aria-pressed="false">رياض</button>
+      <button class="chip border-2 border-white/40 rounded-full px-5 py-2 font-display font-extrabold" data-type="شقة" aria-pressed="false">شقة</button>
+      <button class="chip border-2 border-white/40 rounded-full px-5 py-2 font-display font-extrabold" data-type="فيلا" aria-pressed="false">فيلا</button>
       <button class="chip border-2 border-white/40 rounded-full px-5 py-2 font-display font-extrabold" data-type="ستوديو" aria-pressed="false">ستوديو</button>
     </div>
   </div>
 </section>
 
-<!-- 3. Listings -->
 <section id="listings" class="max-w-6xl mx-auto px-4 py-12">
   <div class="flex items-end justify-between mb-6">
     <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-teal">دور متوفرة دابا</h2>
@@ -90,39 +90,37 @@ tailwind.config = {
   </div>
 </section>
 
-<!-- 4. How it works -->
-<section class="bg-teal-soft">
+<section id="how" class="bg-teal-soft">
   <div class="max-w-6xl mx-auto px-4 py-14">
-    <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-teal text-center">كيفاش كتخدم سكنى</h2>
+    <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-teal text-center">كيفاش كتخدم سكنى يومي</h2>
     <ol class="mt-10 grid gap-8 sm:grid-cols-3">
       <li class="text-center">
         <div class="mx-auto w-14 h-14 rounded-full bg-teal text-brand font-display font-black text-2xl flex items-center justify-center">1</div>
         <h3 class="mt-4 font-display font-extrabold text-xl text-teal">قلب على الدار</h3>
-        <p class="mt-2 text-slate-600 leading-7">استعمل البحث و الفلاتر حتى تلقى الدار اللي كتناسبك.</p>
+        <p class="mt-2 text-slate-600 leading-7">اختار النوع و التواريخ حتى تلقى الدار اللي كتناسب السفر ديالك.</p>
       </li>
       <li class="text-center">
         <div class="mx-auto w-14 h-14 rounded-full bg-teal text-brand font-display font-black text-2xl flex items-center justify-center">2</div>
         <h3 class="mt-4 font-display font-extrabold text-xl text-teal">صيفط في واتساب</h3>
-        <p class="mt-2 text-slate-600 leading-7">كلم مول الدار مباشرة، بلا وسيط و بلا عمولة.</p>
+        <p class="mt-2 text-slate-600 leading-7">كلم مول الدار مباشرة و تأكد معاه من التوفر و الثمن.</p>
       </li>
       <li class="text-center">
         <div class="mx-auto w-14 h-14 rounded-full bg-teal text-brand font-display font-black text-2xl flex items-center justify-center">3</div>
-        <h3 class="mt-4 font-display font-extrabold text-xl text-teal">شوف الدار و كري</h3>
-        <p class="mt-2 text-slate-600 leading-7">دوز تشوف الدار بعينك و تفاهم مع مولها على الكرا.</p>
+        <h3 class="mt-4 font-display font-extrabold text-xl text-teal">احجز و سافر</h3>
+        <p class="mt-2 text-slate-600 leading-7">تفاهم على الحجز و وصل لدارك بلا وسيط و بلا عمولة.</p>
       </li>
     </ol>
   </div>
 </section>
 
-<!-- 5. Owners -->
 <section id="owners" class="max-w-6xl mx-auto px-4 py-14">
   <div class="grid gap-10 lg:grid-cols-2 items-start">
     <div>
-      <h2 class="font-display font-black text-3xl sm:text-4xl text-teal leading-snug">عندك دار في الداوديات؟ حطها فابور في سكنى</h2>
-      <p class="mt-4 text-slate-600 leading-8 max-w-md">النشر مجاني. عمر الفورم و غادي نتواصلو معاك فواتساب باش نزيدو دارك فالموقع.</p>
+      <h2 class="font-display font-black text-3xl sm:text-4xl text-teal leading-snug">عندك رياض ولا شقة فمراكش؟ كريها بالنهار فسكنى يومي</h2>
+      <p class="mt-4 text-slate-600 leading-8 max-w-md">النشر مجاني و بلا عمولة. عمر الفورم و غادي نتواصلو معاك فواتساب باش نزيدو دارك فالموقع.</p>
     </div>
     <form id="ownerForm" action="https://formspree.io/f/xvzwgbag" method="POST" class="bg-white border-2 border-teal-soft rounded-2xl p-5 sm:p-7 space-y-4 shadow-sm" novalidate>
-      <input type="hidden" name="_subject" value="دار جديدة في سكنى">
+      <input type="hidden" name="_subject" value="دار جديدة للكراء اليومي - سكنى يومي">
       <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
       <div>
         <label for="name" class="block font-bold mb-1.5">الاسم</label>
@@ -135,14 +133,16 @@ tailwind.config = {
       <div class="grid grid-cols-2 gap-4">
         <div>
           <label for="type" class="block font-bold mb-1.5">نوع الدار</label>
-          <select id="type" name="type" class="field">
-            <option>بيت</option><option>شقة مشتركة</option><option>ستوديو</option>
-          </select>
+          <select id="type" name="type" class="field"><option>رياض</option><option>شقة</option><option>فيلا</option><option>ستوديو</option></select>
         </div>
         <div>
-          <label for="price" class="block font-bold mb-1.5">الثمن (DH/شهر)</label>
+          <label for="price" class="block font-bold mb-1.5">الثمن (DH/الليلة)</label>
           <input id="price" name="price" type="number" min="0" inputmode="numeric" required class="field">
         </div>
+      </div>
+      <div>
+        <label for="area" class="block font-bold mb-1.5">الحي</label>
+        <input id="area" name="area" type="text" placeholder="جليز، المدينة العتيقة، النخيل..." class="field">
       </div>
       <label class="flex items-start gap-2 text-sm text-slate-600 leading-6">
         <input type="checkbox" name="consent" value="yes" class="mt-1.5 w-4 h-4 accent-[#0F4C5C]">
@@ -154,49 +154,31 @@ tailwind.config = {
   </div>
 </section>
 
-<!-- Privacy policy -->
 <section id="privacy" class="bg-teal-soft">
   <div class="max-w-3xl mx-auto px-4 py-14">
     <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-teal">سياسة الخصوصية</h2>
-    <p class="mt-2 text-sm text-slate-500">آخر تحديث: 27 نونبر 2026</p>
+    <p class="mt-2 text-sm text-slate-500">آخر تحديث: 1 دجنبر 2026</p>
     <div class="mt-6 space-y-6 leading-8 text-slate-700">
-      <div>
-        <h3 class="font-display font-extrabold text-lg text-teal">شنو كنجمعو</h3>
-        <p>فقط المعلومات اللي كتعمر فـ"فورم" أصحاب الدور: الاسم، رقم واتساب، نوع الدار و الثمن. ما كنطلبو حتى معلومة أخرى.</p>
-      </div>
-      <div>
-        <h3 class="font-display font-extrabold text-lg text-teal">علاش كنستعملوها</h3>
-        <p>باش نتواصلو معاك فواتساب و نزيدو دارك فـ"سكنى". ما كنبيعو و ما كنشاركو معلوماتك مع أي جهة للإشهار.</p>
-      </div>
-      <div>
-        <h3 class="font-display font-extrabold text-lg text-teal">فين كتمشي المعلومات</h3>
-        <p>الطلبات كتتصيفط عبر خدمة Formspree اللي كتوصلنا بيها فالبريد. هاد الخدمة كتعالج المعلومات لحسابنا و عندها سياسة الخصوصية ديالها. و فاش كتضغط على زر واتساب، المحادثة كتدوز عبر واتساب و كتخضع لسياسة واتساب.</p>
-      </div>
-      <div>
-        <h3 class="font-display font-extrabold text-lg text-teal">الإعلانات اللي كتنشر</h3>
-        <p>الاسم، الثمن و نوع الدار ممكن يبانو فالموقع بعد موافقتك. رقم واتساب كيتستعمل باش المهتمين يتواصلو معاك.</p>
-      </div>
-      <div>
-        <h3 class="font-display font-extrabold text-lg text-teal">المدة ديال الاحتفاظ</h3>
-        <p>كنحتافظو بمعلوماتك لمدة نشر الإعلان و كنمسحوها فاش تطلب منا ذلك.</p>
-      </div>
-      <div>
-        <h3 class="font-display font-extrabold text-lg text-teal">خدمات خارجية</h3>
-        <p>الموقع كيستعمل Google Fonts و Tailwind و Unsplash باش يعرض الخطوط و التصاميم و الصور. هاد الخدمات ممكن تتوصل بعنوان IP ديالك فاش كتحل الصفحة. ما كنستعملوش ملفات تتبع ولا إعلانات.</p>
-      </div>
-      <div>
-        <h3 class="font-display font-extrabold text-lg text-teal">حقوقك</h3>
-        <p>طبقا للقانون المغربي 09-08 المتعلق بحماية الأشخاص الذاتيين تجاه معالجة المعطيات ذات الطابع الشخصي، عندك الحق فالاطلاع على معلوماتك و تصحيحها و حذفها و الاعتراض على استعمالها. كتب لينا فواتساب على الرقم <a href="https://wa.me/212633337750" target="_blank" rel="noopener" class="text-teal underline font-bold" dir="ltr">0633337750</a> و غادي نجاوبوك.</p>
-      </div>
+      <div><h3 class="font-display font-extrabold text-lg text-teal">شنو كنجمعو</h3>
+        <p>فقط المعلومات اللي كتعمر فـ"فورم" أصحاب الدور: الاسم، رقم واتساب، نوع الدار، الحي و الثمن. و التواريخ اللي كتختار فالبحث كتبقى فجهازك و كتمشي غير فرسالة واتساب فاش كتضغط على زر الحجز.</p></div>
+      <div><h3 class="font-display font-extrabold text-lg text-teal">علاش كنستعملوها</h3>
+        <p>باش نتواصلو معاك فواتساب و نزيدو دارك فـ"سكنى يومي". ما كنبيعو و ما كنشاركو معلوماتك مع أي جهة للإشهار.</p></div>
+      <div><h3 class="font-display font-extrabold text-lg text-teal">فين كتمشي المعلومات</h3>
+        <p>الطلبات كتتصيفط عبر خدمة Formspree اللي كتوصلنا بيها فالبريد، و هاد الخدمة عندها سياسة الخصوصية ديالها. المحادثات فواتساب كتخضع لسياسة واتساب.</p></div>
+      <div><h3 class="font-display font-extrabold text-lg text-teal">الإعلانات و المدة</h3>
+        <p>الاسم، الثمن، النوع و الحي ممكن يبانو فالموقع بعد موافقتك، و رقم واتساب كيتستعمل باش المسافرين يتواصلو معاك. كنحتافظو بمعلوماتك لمدة نشر الإعلان و كنمسحوها فاش تطلب منا ذلك.</p></div>
+      <div><h3 class="font-display font-extrabold text-lg text-teal">خدمات خارجية</h3>
+        <p>الموقع كيستعمل Google Fonts و Tailwind و Unsplash باش يعرض الخطوط و التصاميم و الصور، و هاد الخدمات ممكن تتوصل بعنوان IP ديالك. ما كنستعملوش ملفات تتبع ولا إعلانات.</p></div>
+      <div><h3 class="font-display font-extrabold text-lg text-teal">حقوقك</h3>
+        <p>طبقا للقانون المغربي 09-08 المتعلق بحماية المعطيات ذات الطابع الشخصي، عندك الحق فالاطلاع على معلوماتك و تصحيحها و حذفها و الاعتراض على استعمالها. كتب لينا فواتساب على <a href="https://wa.me/212633337750" target="_blank" rel="noopener" class="text-teal underline font-bold" dir="ltr">0633337750</a>.</p></div>
     </div>
   </div>
 </section>
 </main>
 
-<!-- 6. Footer -->
 <footer class="bg-teal text-white">
   <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-center">
-    <p class="font-display font-black text-xl">Soukna - <span class="text-brand">سكنى</span></p>
+    <p class="font-display font-black text-xl">Soukna Daily - <span class="text-brand">سكنى يومي</span></p>
     <a href="https://instagram.com/soukna.ma" target="_blank" rel="noopener" class="hover:text-brand transition" dir="ltr">Instagram @soukna.ma</a>
     <a href="#privacy" class="hover:text-brand transition">سياسة الخصوصية</a>
     <p class="text-white/80">Marrakech</p>
@@ -206,58 +188,188 @@ tailwind.config = {
 <script>
 (function () {
   var WA = 'https://wa.me/212633337750';
-  var img = function (id) { return 'https://images.unsplash.com/' + id + '?auto=format&fit=crop&w=800&q=70'; };
+  var AR = /[\u0600-\u06FF]/;
+  var lang = 'ar';
 
-  var listings = [
-    { type: 'بيت',         price: 1500, mins: 5,  img: img('photo-1522708323590-d24dbb6b0267'), title: 'بيت واسع بزوج بيبان' },
-    { type: 'شقة مشتركة', price: 700,  mins: 3,  img: img('photo-1502672260266-1c1ef2d93688'), title: 'بيت فشقة مشتركة' },
-    { type: 'ستوديو',      price: 1800, mins: 5,  img: img('photo-1560448204-e02f11c3d0e2'),   title: 'ستوديو نقي و مرتب' },
-    { type: 'شقة مشتركة', price: 650,  mins: 7,  img: img('photo-1493809842364-78817add7ffb'), title: 'بلاصة فشقة بنات' },
-    { type: 'ستوديو',      price: 2200, mins: 4,  img: img('photo-1554995207-c18c203602cb'),   title: 'ستوديو جديد بكوزينة' },
-    { type: 'بيت',         price: 1300, mins: 10, img: img('photo-1505691938895-1758d7feb511'), title: 'بيت هادئ للقراية' }
+  // [fr, en] translations, keyed by the Arabic text
+  var X = {
+    'سكنى يومي Soukna Daily – كراء الدور بالنهار فمراكش': ['Soukna Daily – Locations à la nuit à Marrakech', 'Soukna Daily – Nightly rentals in Marrakech'],
+    'أضف دارك مجانا': ['Ajouter mon bien', 'List your place'],
+    'لقى دار للكراء بالنهار فمراكش': ['Trouvez un logement à la nuit à Marrakech', 'Find a place to stay by the night in Marrakech'],
+    'قلب: رياض، جليز، مسبح...': ['Chercher : riad, Guéliz, piscine…', 'Search: riad, Gueliz, pool…'],
+    'بحث': ['Recherche', 'Search'],
+    'تاريخ الوصول': ['Date d’arrivée', 'Check-in date'],
+    'تاريخ المغادرة': ['Date de départ', 'Check-out date'],
+    'قلب': ['Chercher', 'Search'],
+    'نوع السكن': ['Type de logement', 'Property type'],
+    'الكل': ['Tous', 'All'], 'رياض': ['Riad', 'Riad'], 'شقة': ['Appartement', 'Apartment'], 'فيلا': ['Villa', 'Villa'], 'ستوديو': ['Studio', 'Studio'],
+    'دور متوفرة دابا': ['Logements disponibles', 'Available places'],
+    'ما لقينا والو بهاد البحث': ['Aucun résultat', 'No results found'],
+    'جرب كلمة أخرى ولا بدل نوع السكن.': ['Essayez un autre mot ou changez le type de logement.', 'Try another word or change the property type.'],
+    'عرض الكل': ['Tout afficher', 'Show all'],
+    'كيفاش كتخدم سكنى يومي': ['Comment ça marche', 'How it works'],
+    'قلب على الدار': ['Cherchez un logement', 'Find a place'],
+    'صيفط في واتساب': ['Écrivez sur WhatsApp', 'Message on WhatsApp'],
+    'احجز و سافر': ['Réservez et voyagez', 'Book and travel'],
+    'عندك رياض ولا شقة فمراكش؟ كريها بالنهار فسكنى يومي': ['Vous avez un riad ou un appartement à Marrakech ? Louez-le à la nuit sur Soukna Daily', 'Own a riad or apartment in Marrakech? Rent it by the night on Soukna Daily'],
+    'الاسم': ['Nom', 'Name'],
+    'رقم واتساب': ['Numéro WhatsApp', 'WhatsApp number'],
+    'نوع الدار': ['Type de bien', 'Property type'],
+    'الثمن (DH/الليلة)': ['Prix (DH/nuit)', 'Price (DH/night)'],
+    'الحي': ['Quartier', 'Neighborhood'],
+    'جليز، المدينة العتيقة، النخيل...': ['Guéliz, Médina, Palmeraie…', 'Gueliz, Medina, Palmeraie…'],
+    'قرِيت و موافق على': ['J’ai lu et j’accepte la', 'I have read and accept the'],
+    'سياسة الخصوصية': ['Politique de confidentialité', 'Privacy policy'],
+    'آخر تحديث: 1 دجنبر 2026': ['Dernière mise à jour : 1er décembre 2026', 'Last updated: December 1, 2026'],
+    'شنو كنجمعو': ['Ce que nous collectons', 'What we collect'],
+    'علاش كنستعملوها': ['Pourquoi nous les utilisons', 'Why we use it'],
+    'فين كتمشي المعلومات': ['Où vont vos données', 'Where your data goes'],
+    'الإعلانات و المدة': ['Annonces et durée de conservation', 'Listings and retention'],
+    'خدمات خارجية': ['Services tiers', 'Third-party services'],
+    'حقوقك': ['Vos droits', 'Your rights'],
+    // dynamic content
+    'رياض تقليدي بمسبح': ['Riad traditionnel avec piscine', 'Traditional riad with pool'],
+    'شقة عصرية وسط جليز': ['Appartement moderne au cœur de Guéliz', 'Modern apartment in central Gueliz'],
+    'فيلا فاخرة بجنان واسع': ['Villa de luxe avec grand jardin', 'Luxury villa with large garden'],
+    'ستوديو نقي للمسافرين': ['Studio propre pour voyageurs', 'Clean studio for travelers'],
+    'رياض فخم قرب جامع الفنا': ['Riad de prestige près de Jemaa el-Fna', 'Upscale riad near Jemaa el-Fna'],
+    'شقة عائلية قرب المحطة': ['Appartement familial près de la gare', 'Family apartment near the station'],
+    'المدينة العتيقة': ['Médina', 'Medina'], 'جليز': ['Guéliz', 'Gueliz'], 'النخيل': ['Palmeraie', 'Palmeraie'], 'أكدال': ['Agdal', 'Agdal'],
+    'مسبح': ['Piscine', 'Pool'], 'فطور': ['Petit-déjeuner', 'Breakfast'], 'كليماتيزور': ['Climatisation', 'Air conditioning'],
+    'باركينغ': ['Parking', 'Parking'], 'باربكيو': ['Barbecue', 'Barbecue'], 'تراس': ['Terrasse', 'Terrace'], 'كوزينة': ['Cuisine', 'Kitchen'], 'مفروشة': ['Meublé', 'Furnished'],
+    'DH/الليلة': ['DH/nuit', 'DH/night'],
+    'مراكش': ['Marrakech', 'Marrakech'], 'حتى': ['jusqu’à', 'up to'], 'أشخاص': ['personnes', 'guests'],
+    'بغيت نحجز هاد الدار': ['Je veux réserver', 'I want to book this place'],
+    'سلام، بغيت نحجز:': ['Bonjour, je souhaite réserver :', 'Hello, I’d like to book:'],
+    'من:': ['Du :', 'From:'], 'إلى:': ['Au :', 'To:'],
+    'عمر كل الخانات من فضلك.': ['Merci de remplir tous les champs.', 'Please fill in all fields.'],
+    'رقم واتساب غير صحيح، مثال: 0612345678': ['Numéro WhatsApp invalide, exemple : 0612345678', 'Invalid WhatsApp number, e.g. 0612345678'],
+    'خاصك توافق على سياسة الخصوصية.': ['Vous devez accepter la politique de confidentialité.', 'You must accept the privacy policy.'],
+    'كنصيفطو...': ['Envoi…', 'Sending…'],
+    'شكرا': ['Merci', 'Thank you'],
+    'توصلنا بطلبك و غادي نتواصلو معاك فواتساب.': ['Nous avons bien reçu votre demande et vous contacterons sur WhatsApp.', 'We received your request and will contact you on WhatsApp.'],
+    'وقع مشكل فالإرسال. عاود المحاولة ولا تواصل معنا مباشرة فـ': ['Échec de l’envoi. Réessayez ou contactez-nous directement sur', 'Sending failed. Try again or contact us directly on'],
+    'واتساب': ['WhatsApp', 'WhatsApp']
+  };
+  // longer paragraphs, keyed by id
+  var B = {
+    hero: ['Riad, appartement, villa, studio – louez pour une nuit ou plus et contactez directement le propriétaire – sans intermédiaire', 'Riad, apartment, villa, studio – book one night or more and contact the owner directly – no middleman'],
+    hint: ['Les dates choisies sont ajoutées au message WhatsApp envoyé au propriétaire.', 'The dates you pick are added to the WhatsApp message sent to the owner.'],
+    s1: ['Choisissez le type de logement et les dates qui conviennent à votre voyage.', 'Pick the property type and dates that suit your trip.'],
+    s2: ['Parlez directement au propriétaire et confirmez la disponibilité et le prix.', 'Talk to the owner directly and confirm availability and price.'],
+    s3: ['Convenez de la réservation et rejoignez votre logement, sans intermédiaire ni commission.', 'Agree on the booking and arrive at your place, with no middleman and no commission.'],
+    own: ['La publication est gratuite et sans commission. Remplissez le formulaire et nous vous contacterons sur WhatsApp pour ajouter votre bien au site.', 'Listing is free with no commission. Fill in the form and we’ll contact you on WhatsApp to add your place to the site.'],
+    pv1: ['Uniquement les informations saisies dans le formulaire propriétaires : nom, numéro WhatsApp, type de bien, quartier et prix. Les dates choisies dans la recherche restent sur votre appareil et ne sont envoyées que dans le message WhatsApp lorsque vous cliquez sur le bouton de réservation.', 'Only what you enter in the owner form: name, WhatsApp number, property type, neighborhood and price. The dates you pick in the search stay on your device and are only sent in the WhatsApp message when you tap the booking button.'],
+    pv2: ['Pour vous contacter sur WhatsApp et publier votre bien sur Soukna Daily. Nous ne vendons ni ne partageons vos informations à des fins publicitaires.', 'To contact you on WhatsApp and publish your place on Soukna Daily. We never sell or share your information for advertising.'],
+    pv3: ['Les demandes sont envoyées via le service Formspree, qui nous les transmet par e-mail et dispose de sa propre politique de confidentialité. Les conversations WhatsApp sont soumises à la politique de WhatsApp.', 'Requests are sent through Formspree, which forwards them to us by email and has its own privacy policy. WhatsApp conversations are subject to WhatsApp’s policy.'],
+    pv4: ['Votre nom, le prix, le type de bien et le quartier peuvent apparaître sur le site avec votre accord ; votre numéro WhatsApp permet aux voyageurs de vous contacter. Nous conservons vos informations pendant la durée de l’annonce et les supprimons à votre demande.', 'Your name, price, property type and neighborhood may appear on the site with your consent, and your WhatsApp number lets travelers contact you. We keep your information while your listing is live and delete it on request.'],
+    pv5: ['Le site utilise Google Fonts, Tailwind et Unsplash pour afficher polices, styles et images ; ces services peuvent recevoir votre adresse IP. Nous n’utilisons ni cookies de suivi ni publicité.', 'The site uses Google Fonts, Tailwind and Unsplash to display fonts, styles and images; these services may receive your IP address. We use no tracking cookies and no ads.'],
+    pv6: ['Conformément à la loi marocaine 09-08 relative à la protection des données personnelles, vous disposez d’un droit d’accès, de rectification, de suppression et d’opposition. Écrivez-nous sur WhatsApp au', 'Under Moroccan Law 09-08 on personal data protection, you have the right to access, correct, delete and object to the use of your data. Message us on WhatsApp at']
+  };
+  var BLOCKS = [
+    ['.zellij p', ['hero', 'hint']],
+    ['#how li p', ['s1', 's2', 's3']],
+    ['#owners .grid > div:first-child p', ['own']],
+    ['#privacy .space-y-6 > div > p', ['pv1', 'pv2', 'pv3', 'pv4', 'pv5', 'pv6']]
   ];
-  var features = ['WiFi', 'مفروش', 'قريب للجامعة'];
+  var idx = function () { return lang === 'fr' ? 0 : 1; };
+  var t = function (k) { return lang === 'ar' || !X[k] ? k : X[k][idx()]; };
+  var esc = function (s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;'); };
 
-  var grid = document.getElementById('grid');
-  var empty = document.getElementById('empty');
-  var count = document.getElementById('count');
-  var search = document.getElementById('search');
+  // ---- translate static page text ----
+  var recs = [], attrs = [], blocks = [];
+  function collect() {
+    BLOCKS.forEach(function (b) {
+      var els = document.querySelectorAll(b[0]);
+      b[1].forEach(function (k, i) {
+        var el = els[i]; if (!el) return;
+        var a = el.querySelector('a');
+        blocks.push({ el: el, k: k, ar: el.innerHTML, tail: a ? ' ' + a.outerHTML : '' });
+        el.setAttribute('data-k', k);
+      });
+    });
+    var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, { acceptNode: function (n) {
+      return AR.test(n.nodeValue) && !n.parentNode.closest('script,style,[data-k]') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+    } });
+    var n;
+    while ((n = w.nextNode())) {
+      var m = n.nodeValue.match(/^(\s*)([\s\S]*?)(\s*)$/);
+      recs.push({ n: n, lead: m[1], ar: m[2], trail: m[3] });
+    }
+    document.querySelectorAll('[placeholder],[aria-label]').forEach(function (el) {
+      ['placeholder', 'aria-label'].forEach(function (at) {
+        var v = el.getAttribute(at);
+        if (v && AR.test(v)) attrs.push({ el: el, at: at, ar: v });
+      });
+    });
+  }
+  function applyStatic() {
+    recs.forEach(function (r) { r.n.nodeValue = r.lead + t(r.ar) + r.trail; });
+    attrs.forEach(function (a) { a.el.setAttribute(a.at, t(a.ar)); });
+    blocks.forEach(function (b) { b.el.innerHTML = lang === 'ar' ? b.ar : esc(B[b.k][idx()]) + b.tail; });
+    document.title = t('سكنى يومي Soukna Daily – كراء الدور بالنهار فمراكش');
+  }
+
+  // ---- listings ----
+  var u = function (id) { return 'https://images.unsplash.com/' + id + '?auto=format&fit=crop&w=800&q=70'; };
+  var ph = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300"><rect width="400" height="300" fill="#0F4C5C"/><g fill="none" stroke="#FF9F45" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="M140 160l60-50 60 50"/><path d="M155 150v60h90v-60"/><path d="M188 210v-35h24v35"/></g></svg>');
+  var listings = [
+    { type: 'رياض',   price: 900,  area: 'المدينة العتيقة', guests: 6,  title: 'رياض تقليدي بمسبح',       img: u('photo-1564013799919-ab600027ffc6'), feats: ['WiFi', 'مسبح', 'فطور'] },
+    { type: 'شقة',    price: 450,  area: 'جليز',            guests: 4,  title: 'شقة عصرية وسط جليز',       img: u('photo-1502672260266-1c1ef2d93688'), feats: ['WiFi', 'كليماتيزور', 'باركينغ'] },
+    { type: 'فيلا',   price: 2200, area: 'النخيل',          guests: 10, title: 'فيلا فاخرة بجنان واسع',    img: u('photo-1613490493576-7fde63acd811'), feats: ['WiFi', 'مسبح', 'باربكيو'] },
+    { type: 'ستوديو', price: 300,  area: 'جليز',            guests: 2,  title: 'ستوديو نقي للمسافرين',     img: u('photo-1560448204-e02f11c3d0e2'),    feats: ['WiFi', 'كليماتيزور', 'كوزينة'] },
+    { type: 'رياض',   price: 1200, area: 'المدينة العتيقة', guests: 8,  title: 'رياض فخم قرب جامع الفنا',  img: u('photo-1522708323590-d24dbb6b0267'), feats: ['WiFi', 'تراس', 'فطور'] },
+    { type: 'شقة',    price: 550,  area: 'أكدال',           guests: 5,  title: 'شقة عائلية قرب المحطة',    img: u('photo-1505691938895-1758d7feb511'), feats: ['WiFi', 'كليماتيزور', 'مفروشة'] }
+  ];
+
+  var grid = document.getElementById('grid'), empty = document.getElementById('empty'), count = document.getElementById('count');
+  var search = document.getElementById('search'), dIn = document.getElementById('dIn'), dOut = document.getElementById('dOut');
   var chips = document.querySelectorAll('#filters .chip');
   var state = { type: 'all', q: '' };
 
-  function card(l) {
-    var feats = features.map(function (f) {
-      return '<li class="bg-teal-soft text-teal text-sm font-bold rounded-full px-3 py-1">' + f + '</li>';
-    }).join('');
-    return '' +
-    '<article class="bg-white rounded-2xl overflow-hidden border border-teal-soft shadow-sm hover:shadow-md transition-shadow flex flex-col">' +
-      '<div class="relative">' +
-        '<img class="card-img" loading="lazy" alt="' + l.title + '" src="' + l.img + '" onerror="this.style.visibility=\'hidden\'">' +
-        '<span class="absolute top-3 right-3 bg-brand text-[#3a1d00] font-display font-extrabold text-sm rounded-full px-3 py-1">' + l.type + '</span>' +
-      '</div>' +
+  function waLink(l) {
+    var tx = t('سلام، بغيت نحجز:') + ' ' + t(l.title) + ' (' + t(l.area) + ')';
+    if (dIn.value) tx += '\n' + t('من:') + ' ' + dIn.value;
+    if (dOut.value) tx += '\n' + t('إلى:') + ' ' + dOut.value;
+    return WA + '?text=' + encodeURIComponent(tx);
+  }
+  function countText(n) {
+    if (lang === 'fr') return n + (n === 1 ? ' logement' : ' logements');
+    if (lang === 'en') return n + (n === 1 ? ' place' : ' places');
+    return n + (n === 1 ? ' دار' : ' دور');
+  }
+
+  function card(l, i) {
+    var feats = l.feats.map(function (f) { return '<li class="bg-teal-soft text-teal text-sm font-bold rounded-full px-3 py-1">' + t(f) + '</li>'; }).join('');
+    return '<article class="bg-white rounded-2xl overflow-hidden border border-teal-soft shadow-sm hover:shadow-md transition-shadow flex flex-col">' +
+      '<div class="relative"><img class="card-img" loading="lazy" alt="' + t(l.title) + '" src="' + l.img + '" onerror="this.onerror=null;this.src=\'' + ph + '\'">' +
+      '<span class="absolute top-3 right-3 bg-brand text-[#3a1d00] font-display font-extrabold text-sm rounded-full px-3 py-1">' + t(l.type) + '</span></div>' +
       '<div class="p-4 flex flex-col gap-3 flex-1">' +
-        '<h3 class="font-display font-extrabold text-lg text-teal">' + l.title + '</h3>' +
-        '<p class="font-display font-black text-2xl text-teal-dark">' + l.price.toLocaleString('en-US') + ' <span class="text-base font-bold text-slate-500">DH/شهر</span></p>' +
-        '<p class="flex items-center gap-1.5 text-slate-600"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FF9F45" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>الداوديات - ' + l.mins + ' دقايق للقانون</p>' +
-        '<ul class="flex flex-wrap gap-2">' + feats + '</ul>' +
-        '<a href="' + WA + '" target="_blank" rel="noopener" class="wa-btn mt-auto text-white font-display font-extrabold text-center rounded-xl py-3 transition flex items-center justify-center gap-2">' +
-          '<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.2 14.1c-.2.6-1.300 1.200-1.800 1.200-.5.100-1 .2-3.300-.7-2.800-1.100-4.500-4-4.700-4.200-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.200.1.400 0 .5l-.4.600c-.1.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.100.5.100.6-.1l.9-1.100c.2-.3.400-.2.600-.1l1.900.9c.3.100.5.200.5.300.1.200.1.800-.1 1.400z"/></svg>' +
-          'بغيت نشوف هاد الدار</a>' +
-      '</div>' +
-    '</article>';
+      '<h3 class="font-display font-extrabold text-lg text-teal">' + t(l.title) + '</h3>' +
+      '<p class="font-display font-black text-2xl text-teal-dark">' + l.price.toLocaleString('en-US') + ' <span class="text-base font-bold text-slate-500">' + t('DH/الليلة') + '</span></p>' +
+      '<p class="text-slate-600">' + t(l.area) + ' - ' + t('مراكش') + ' · ' + t('حتى') + ' ' + l.guests + ' ' + t('أشخاص') + '</p>' +
+      '<ul class="flex flex-wrap gap-2">' + feats + '</ul>' +
+      '<a data-i="' + i + '" href="' + waLink(l) + '" target="_blank" rel="noopener" class="wa-btn mt-auto text-white font-display font-extrabold text-center rounded-xl py-3 transition">' + t('بغيت نحجز هاد الدار') + '</a>' +
+      '</div></article>';
   }
 
   function render() {
     var q = state.q.trim().toLowerCase();
     var out = listings.filter(function (l) {
-      var okType = state.type === 'all' || l.type === state.type;
-      var hay = (l.type + ' ' + l.title + ' ' + l.price + ' ' + features.join(' ') + ' الداوديات').toLowerCase();
-      return okType && (!q || hay.indexOf(q) !== -1);
+      var hay = [l.type, l.title, l.area, l.feats.join(' '), l.price, t(l.type), t(l.title), t(l.area), l.feats.map(t).join(' ')].join(' ').toLowerCase();
+      return (state.type === 'all' || l.type === state.type) && (!q || hay.indexOf(q) !== -1);
     });
-    grid.innerHTML = out.map(card).join('');
+    grid.innerHTML = out.map(function (l) { return card(l, listings.indexOf(l)); }).join('');
     empty.classList.toggle('hidden', out.length > 0);
-    count.textContent = out.length + (out.length === 1 ? ' دار' : ' دور');
+    count.textContent = countText(out.length);
   }
+
+  function refreshLinks() {
+    grid.querySelectorAll('a[data-i]').forEach(function (a) { a.href = waLink(listings[+a.getAttribute('data-i')]); });
+  }
+  dIn.addEventListener('change', function () { if (dOut.value && dOut.value < dIn.value) dOut.value = dIn.value; dOut.min = dIn.value; refreshLinks(); });
+  dOut.addEventListener('change', refreshLinks);
+  var today = new Date().toISOString().slice(0, 10); dIn.min = today; dOut.min = today;
 
   chips.forEach(function (c) {
     c.addEventListener('click', function () {
@@ -266,25 +378,19 @@ tailwind.config = {
       render();
     });
   });
-
   search.addEventListener('input', function () { state.q = search.value; render(); });
   document.getElementById('searchBtn').addEventListener('click', function () {
-    state.q = search.value; render();
-    document.getElementById('listings').scrollIntoView();
+    state.q = search.value; render(); document.getElementById('listings').scrollIntoView();
   });
-  search.addEventListener('keydown', function (e) {
-    if (e.key === 'Enter') { document.getElementById('searchBtn').click(); }
-  });
+  search.addEventListener('keydown', function (e) { if (e.key === 'Enter') document.getElementById('searchBtn').click(); });
   document.getElementById('reset').addEventListener('click', function () {
     state = { type: 'all', q: '' }; search.value = '';
     chips.forEach(function (x) { x.setAttribute('aria-pressed', x.getAttribute('data-type') === 'all' ? 'true' : 'false'); });
     render();
   });
 
-  // Owner form: sends to Formspree
-  var form = document.getElementById('ownerForm');
-  var msg = document.getElementById('formMsg');
-  var sendBtn = document.getElementById('sendBtn');
+  // ---- owner form ----
+  var form = document.getElementById('ownerForm'), msg = document.getElementById('formMsg'), sendBtn = document.getElementById('sendBtn');
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var name = form.elements['name'].value.trim();
@@ -292,24 +398,42 @@ tailwind.config = {
     var price = form.elements['price'].value.trim();
     var phoneOk = /^(\+212|00212|0)[5-7]\d{8}$/.test(phone);
     msg.style.color = '#b42318';
-    if (!name || !price || !phone) { msg.textContent = 'عمر كل الخانات من فضلك.'; return; }
-    if (!phoneOk) { msg.textContent = 'رقم واتساب غير صحيح، مثال: 0612345678'; return; }
-    if (!form.elements['consent'].checked) { msg.textContent = 'خاصك توافق على سياسة الخصوصية.'; return; }
-    sendBtn.disabled = true; sendBtn.textContent = 'كنصيفطو...';
+    if (!name || !price || !phone) { msg.textContent = t('عمر كل الخانات من فضلك.'); return; }
+    if (!phoneOk) { msg.textContent = t('رقم واتساب غير صحيح، مثال: 0612345678'); return; }
+    if (!form.elements['consent'].checked) { msg.textContent = t('خاصك توافق على سياسة الخصوصية.'); return; }
+    sendBtn.disabled = true; sendBtn.textContent = t('كنصيفطو...');
     fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })
       .then(function (r) {
         if (!r.ok) throw new Error('bad');
         msg.style.color = '#0F4C5C';
-        msg.textContent = 'شكرا ' + name + '! توصلنا بطلبك و غادي نتواصلو معاك فواتساب.';
+        msg.textContent = t('شكرا') + ' ' + name + '! ' + t('توصلنا بطلبك و غادي نتواصلو معاك فواتساب.');
         form.reset();
       })
       .catch(function () {
-        msg.innerHTML = 'وقع مشكل فالإرسال. عاود المحاولة ولا تواصل معنا مباشرة فـ <a class="underline font-bold" href="' + WA + '" target="_blank" rel="noopener">واتساب</a>.';
+        msg.innerHTML = esc(t('وقع مشكل فالإرسال. عاود المحاولة ولا تواصل معنا مباشرة فـ')) + ' <a class="underline font-bold" href="' + WA + '" target="_blank" rel="noopener">' + t('واتساب') + '</a>.';
       })
-      .finally(function () { sendBtn.disabled = false; sendBtn.textContent = 'أضف دارك مجانا'; });
+      .finally(function () { sendBtn.disabled = false; sendBtn.textContent = t('أضف دارك مجانا'); });
   });
 
-  render();
+  // ---- language switcher ----
+  var sel = document.getElementById('lang');
+  function setLang(l) {
+    lang = l;
+    document.documentElement.lang = l;
+    document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr';
+    sel.value = l;
+    msg.textContent = '';
+    applyStatic();
+    render();
+    try { localStorage.setItem('soukna_lang', l); } catch (err) {}
+  }
+  sel.addEventListener('change', function () { setLang(sel.value); });
+
+  collect();
+  var saved = 'ar';
+  try { saved = localStorage.getItem('soukna_lang') || 'ar'; } catch (err) {}
+  if (saved !== 'fr' && saved !== 'en') saved = 'ar';
+  if (saved === 'ar') render(); else setLang(saved);
 })();
 </script>
 </body>
